@@ -1,0 +1,9 @@
+# 智能盯盘工作流
+*.pyc
+__pycache__/
+logs/
+*.log
+monitor.pid
+data/
+*.tar.gz
+.env
